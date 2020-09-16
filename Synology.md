@@ -1,5 +1,5 @@
 Since Medusa has switched to run on Python 3.6 and higher. Two synology (spk) packages have been created, that should work fine.
-We recommend the usage of the package maintained by @benjv.
+We recommend the usage of the package maintained by [benjv](https://github.com/BenjV).
 
 ## Installation
 1. Install the python 3 package that can be found in the SynoCommunity repository.
