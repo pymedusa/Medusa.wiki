@@ -8,3 +8,5 @@ We recommend the usage of the package maintained by [benjv](https://github.com/B
 ## Configuration
 1. Add the owner of the folder where you downloader puts its files, to the group "sc-download".
 2. Also if you use "move' files in the PostProcessing then the owner of the folder where you move to must be added to the "sc-download" group.
+
+An alternative (unsupported) package could be: [Synology NAS (alternative)](https://mega.nz/file/XxYC3Ybb#cdKtWua9x51afjJDeUt1cHKzvy0FH3vlPIGTogk_nSI)
