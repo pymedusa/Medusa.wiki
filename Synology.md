@@ -5,6 +5,6 @@ We recommend the usage of the package maintained by [benjv](https://github.com/B
 1. Install the python 3 package that can be found in the SynoCommunity repository.
 2. Make sure to get the latest released package [here](https://github.com/BenjV/SYNO-packages)
 
-## Note!
+## Configuration
 1. Add the owner of the folder where you downloader puts its files, to the group "sc-download".
 2. Also if you use "move' files in the PostProcessing then the owner of the folder where you move to must be added to the "sc-download" group.
