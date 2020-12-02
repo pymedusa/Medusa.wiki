@@ -2,8 +2,8 @@ Since Medusa has switched to run on Python 3.6 and higher. Two synology (spk) pa
 We recommend the usage of the package maintained by [benjv](https://github.com/BenjV).
 
 ## Installation
-1. Install the python 3 package that can be found in the SynoCommunity repository.
-2. Make sure to get the latest released package [here](https://github.com/BenjV/SYNO-packages)
+1. Install the Python 3 package that can be found in the [SynoCommunity repository](https://synocommunity.com/package/python3) ([Which architecture?](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model)).
+2. Make sure to get the latest released package [here](https://github.com/BenjV/SYNO-packages).
 
 ## Configuration
 1. Add the owner of the folder where you downloader puts its files, to the group "sc-download".
