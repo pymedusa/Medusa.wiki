@@ -4,20 +4,20 @@ Post Processing is a name for a collection of actions that are taken after a fil
 
 ## Post Processing explained
 
-To start Post Processing in Medusa you have 3 possibility's. 
+To start Post Processing in Medusa you have 4 possibility's. 
 
-### Scheduled post processing
+1. Scheduled post processing
 Let Medusa scan/monitor the `TV Download Dir` for newly downloaded episodes by your download client. Once Medusa detects a new file the Post processing starts.
 
-### Manual Post Processing
+2. Manual Post Processing
 [Manual Post Processing](https://github.com/pymedusa/Medusa/wiki/Post-Processing#manual-post-processing).
 
-### Use a script like nzbToMedia/torrentToMedia
+3. Use a script like nzbToMedia/torrentToMedia
 A script is triggered from the download client each time a donwload finished. The script will inform Medusa that a new episode was downloaded.
 This is the ideal/preferred way for NAS devices. As this method doesn't need the constant scanning of the `TV Download Dir` it will allow the hard disks to go into sleep. Some might already be familiar with the SABtoSickbeard script that is used in combination with SABNZBz. However not all download clients support the running of those scripts after a download so Medusa can be informed.  
 For more detailed information about an individual setting see the [Main Settings Wiki](https://github.com/pymedusa/Medusa/wiki/Settings-explained#post-processing).
 
-### (experimental) Download Handler
+4. (experimental) Download Handler
 A new feature that medusa offers, is using the download handler.
 The download handler uses a periodic check that contacts your download clients through their API. If a download is finished, it will post-process that resource directly. It has some other advantages, like:
   - Trigger specific actions on the torrent when download is finished or when the torrent has finished seeding
