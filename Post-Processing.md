@@ -30,6 +30,7 @@ The download handler uses a periodic check that contacts your download clients t
   - It only processes the files offered by the client. If you have other downloads in your completed folder, it won't touch those.
   - It runs async. Meaning a separated thread is spawn for the postprocessing. The UI will be available during postprocessing.
   - Configure the download handler interval in config -> postprocessing. Or start it manually in manage -> searches.
+  - Use failed download handling. When a download failes or failes to process medusa will try to snatch a new candidate and directly send it to the client.
 
 ## Manual Post Processing
 
