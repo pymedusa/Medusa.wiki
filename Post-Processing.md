@@ -18,14 +18,15 @@ This is the ideal/preferred way for NAS devices. As this method doesn't need the
 For more detailed information about an individual setting see the [Main Settings Wiki](https://github.com/pymedusa/Medusa/wiki/Settings-explained#post-processing).
 
 4. (experimental) Download Handler
-[Download Handler](https://github.com/pymedusa/Medusa/wiki/Post-Processing#download-handler).
+[Download Handler](https://github.com/pymedusa/Medusa/wiki/Post-Processing#download-handler). 
+Note! As this is current an experimental feature, you'll need to enable experimental features in config > general > advanced.
 
 ## Download Handler
 
 A new feature that medusa offers, is using the download handler.
 The download handler uses a periodic check that contacts your download clients through their API. If a download is finished, it will post-process that resource directly. It has some other advantages, like:
   - Trigger specific actions on the torrent when download is finished or when the torrent has finished seeding
-    - Configure a global seed ratio, or one per provider
+    - Configure a global seed ratio, or one per provider. Configuring a ratio of 0, will run the action after download instead of after seeding.
     - Set actions like pause torrent, remove torrent or remove torrent with data. 
   - It only processes the files offered by the client. If you have other downloads in your completed folder, it won't touch those.
   - It runs async. Meaning a separated thread is spawn for the postprocessing. The UI will be available during postprocessing.
