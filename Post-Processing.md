@@ -50,6 +50,8 @@ Moves the file to your show folder. (And so removes the file in your `TV Downloa
 Creates a hard link in your shows folder, and leaves the file also in your `TV Download Dir`. This is ideal if you want to seed your file. Once you are done seeding simply let the download client remove the file.  
  * `Symbolic link`  
 Creates a link in your shows folder to the file inside your `TV Download Dir`. Note if you remove the file the link also doesn't work anymore.!  
+ * `sync vs async`
+Asyc will replace the sync option in time as the default option. Async will run the postprocess job in the background, but provide updates when the postprocess job has finished.
 
 `Force already Post Processed Dir/Files:`  
 Forces already Post Processed Dir/Files, use only in case you have problems.  
