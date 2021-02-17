@@ -115,6 +115,10 @@ Go to the `[Nzb]` section and add/change the following settings. :
 
 Thats it. Now save the file.  
 
+### fork = medusa-apiv2
+As of Medusa version 0.5.9 a new feature download handler has been added. With this change Medusa also support async postprocessing. This means that while using async postprocessing, medusa can continue running other tasks in parrallel.
+
+Support for async postprocessing has been added through the apiv2. To make use of async postprocessing, you will have to set fork to `medusa-apiv2` and fill in the api key. For more info on the download handler please visit Medusa's ([wiki](https://github.com/pymedusa/Medusa/wiki/Post-Processing#download-handler)).
 
 ## Configure nzbtosickbeard.py with SABnzbd
 
