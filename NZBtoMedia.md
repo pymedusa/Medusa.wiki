@@ -99,7 +99,9 @@ Go to the `[SickBeard]` section and add/change the following settings. :
 * `port = 8081`            (Change the port to the one that your Medusa install uses)   
 * `username =`             (Add your username if you have enabled login in Medusa)  
 * `password =`             (Add your password if you have enabled login in Medusa)  
-* `fork =`                 (Only replace `auto` with `medusa`if detection problems)  
+* `fork = medusa / medusa-apiv2` (Only replace `auto` with `medusa`if detection problems)
+* `force = 0`              (Skip detection for already processed downloads) (fork=medusa-apiv2 only)
+* `is_priority = 0         (Always overwrite existing downloads with a new one, discard quality checks) (fork=medusa-apiv2 only)
 
 Go to the `[Nzb]` section and add/change the following settings. :    
 
