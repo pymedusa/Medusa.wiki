@@ -4,6 +4,7 @@ We recommend the usage of the package maintained by [BenjV](https://github.com/B
 ## Installation
 1. Install the Python 3 package that can be found in the [SynoCommunity repository](https://synocommunity.com/package/python3) ([Which architecture?](https://github.com/SynoCommunity/spksrc/wiki/Architecture-per-Synology-model)).
 2. Make sure to get the latest released package [here](https://github.com/BenjV/SYNO-packages).
+Check the readme.md on BenjV/SYNO-packages repository for more information on which version to use on DSM version 7 and older.
 
 ## Configuration
 1. Add the owner of the folder where you downloader puts its files, to the group "sc-download".
