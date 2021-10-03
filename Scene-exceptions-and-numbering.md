@@ -18,7 +18,8 @@ So when you have a show that requires a manual scene exception please submit a P
 
 Sometimes release groups and uploaders use different episode numbers then an indexer like TheTVDB does. When that happens Medusa can have problems downloading the correct episode.
 To get around that problem there is the possibility to add Scene numbers.
-This can be done manually or automatically. For manually you need to enable the `Scene` column on the show page. To do that open the show and pres the `select column` button and select the `Scene` option. Now you will see a small field in front of every episode. Here you can manually add the scene number. 
+This can be done manually or automatically. For manually you need to enable the `Scene` column on the show page. To do that open the show and pres the `select column` button and select the `Scene` option. Now you will see a small field in front of every episode. Here you can manually add the scene number. These column settings are saved in cookies. If column settings are not saving clear your cookies. Using Medusa with Organizr v2 inside of iFrames will similarly cause column settings not to save.
+
 Automatic adding of scene numbers is done with the help of http://thexem.de
 If you take the show `Pawn Stars` for example http://thexem.de/xem/show/1759 you see that different episode numbers are used by the indexers, but thexem.de renumbers/links them to the correct numbers so that Medusa can find the episode.
 If there are problematic shows that use a different numbering scheme then please consider adding those on thexem.de so that other users can also profit from the change and don't need to manually add it locally. 
