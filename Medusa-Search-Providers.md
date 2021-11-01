@@ -4,17 +4,9 @@
 
 Website: https://omgwtfnzbs.me/  
 
-### Wombles ### 
-
-Wombles Index is a free RSS feed that reports recent public releases. Wombles does not support (backlog) searches and thus can only be used to grab new releases as they are posted.
-
 ### NZBs.org ### 
 
 NZBs indexer
-
-### AnimeNZB ###
-
-NZB indexer specialized in 
 
 ### BinSearch ###
 
