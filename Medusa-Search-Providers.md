@@ -2,7 +2,7 @@
 
 ### Omgwtfnzbs! ### 
 
-Website: https://omgwtfnzbs.org/  
+Website: https://omgwtfnzbs.me/  
 
 ### Wombles ### 
 
