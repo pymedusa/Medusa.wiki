@@ -2,11 +2,11 @@
 
 ### Omgwtfnzbs! ### 
 
-Website: https://omgwtfnzbs.me/  
+NZB Indexer
 
 ### NZBs.org ### 
 
-NZBs indexer
+NZB indexer
 
 ### BinSearch ###
 
@@ -14,15 +14,15 @@ NZB Search Engine
 
 ### NZB.cat ###
 
-NZBs Indexer
+NZB Indexer
 
 ### NZBs Geek ###
 
-NZBs Indexer
+NZB Indexer
 
 ### Usenet-Crawler ###
 
-NZBs indexer
+NZB indexer
 
 ## Torrents ##
 
