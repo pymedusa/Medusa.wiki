@@ -2,23 +2,23 @@
 
 ### Omgwtfnzbs! ### 
 
-NZB Indexer
+Subscription based NZB Indexer
 
 ### NZBs.org ### 
 
-NZB indexer
+Subscription based NZB indexer
 
 ### BinSearch ###
 
-NZB Search Engine
+Free Search Engine
 
 ### NZB.cat ###
 
-NZB Indexer
+Subscription based NZB Indexer
 
 ### NZBs Geek ###
 
-NZB Indexer
+Subscription based NZB Indexer
 
 ### Usenet-Crawler ###
 
