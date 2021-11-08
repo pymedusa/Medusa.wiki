@@ -1,5 +1,7 @@
 ## Usenet  ##
 
+[Link to popular NZB indexers with respective details, costs, and query limits.](https://github.com/theotherp/nzbhydra/wiki/Indexer-API-Limits)
+
 ### Omgwtfnzbs! ### 
 
 Subscription based NZB Indexer
