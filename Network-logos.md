@@ -9,7 +9,7 @@ In case there are errors in the name please change/report them to one of the abo
 
 ## Where are the logos located in Medusa?  
 
-They are located under :  `*/sickbeard/gui/slick/images/network`
+They are located under :  `themes-default/slim/static/images/network`
 
 ## How to add network logos for Medusa?  
 
@@ -27,11 +27,16 @@ Some guidelines for the network logos are :
 The last is because Medusa has two color themes, Dark and Light. If the logo contains too much of either color it will not show properly/correctly on one of those themes. Make sure you test/check this.
 
 Last step is to rename the image. It needs to have the exact name of the network in the show overview list.
-Also use only lower case characters as upper case characters are not recognized.
+Also, use only lower case characters as upper case characters are not recognized. Replace space characters with dashes.
 
-Example : `Sky Atlantic`   this needs to be renamed to `sky atlantic` So the logo filename will be sky atlantic.png
+Example : `Sky Atlantic`   this needs to be renamed to `sky-atlantic` So the logo filename will be `sky-atlantic.png`
 
 Note : Special characters are not supported!
 
-When you have the logo ready it needs to be added to Medusa. This is done with a Pull request on GitHub. You can use a program like [Sourcetree](https://www.sourcetreeapp.com/) for submitting.
+After adding the logo to the `themes-default`, you will need to run a post-processing method to generate copies of the image to the "dark" and "light" theme folders. Run the following commands inside the `themes-default/slim` directory to do this:
+- `yarn install`
+- `gulp sync`
+- `yarn dev`
+
+When you have the logo(s) ready they needs to be added to Medusa. This is done with a Pull request on GitHub. You can use a program like [Sourcetree](https://www.sourcetreeapp.com/) for submitting.
 If you are not able to do this, then you can alternatively post the logo and exact filename on our Medusa [issue tracker](https://github.com/pymedusa/sickrage-issues/issues ), and one of the contributors/developers will then add it for you.
