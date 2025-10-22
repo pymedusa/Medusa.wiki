@@ -15,21 +15,21 @@ As you can see below Medusa supports a massive amount of customization settings,
 
 ![helpinfo](https://cloud.githubusercontent.com/assets/7928052/13013132/70b0840c-d1ae-11e5-8894-f3dd8b95dfe9.png)
 
-`SR Version:`  
+`Version:`  
 This show the exact version of Medusa you are using. Medusa gets updated with so called Commits (code updates). And by knowing the last Commit your particulair Medusa is running, you can tell if you missed updates and/or helps the Develpors trouble shooting a problem you have.  
-`SR User:`  
+`User:`  
 This shows the user on your system that is running Medusa.  
-`SR Locale:`  
+`Locale:`  
 This shows your Locale (language) setting that your system uses. Its strongly advised that u use UTF-8 to prevent any problems with special characters.  
-`SR Config file:`  
+`Config file:`  
 Shows the location of your config.ini file. It includes all your settings for Medusa.  
-`SR Database file:`  
+`Database file:`  
 Shows the location of your sickbeard.db file. It includes all your shows for Medusa.  
-`SR Cache Dir:`  
+`Cache Dir:`  
 Shows the location of your cache folder. It includes all your search data, banners and other temporary files for Medusa.  
-`SR Log Dir:`  
+`Log Dir:`  
 Shows the location of your application.log file. It includes all the events, warnings and errors. If you ever experience problems or issues, the log will be your best friend.    
-`SR Arguments:`  
+`Arguments:`  
 Shows with what arguments Medusa has been started.  
 `Python Version:`  
 This shows your Python version. Medusa needs a minimal version of 2.7 but the more recent the better. Also make sure pyopenssl and cryptography modules are included in your Python version.  
