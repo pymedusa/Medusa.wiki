@@ -23,7 +23,7 @@
 * [Unable to sent torrent to synology download station](https://github.com/pymedusa/Medusa/wiki/FAQ's-and-Fixes#unable-to-sent-torrent-to-synology-download-station)  
 
 ## Where are the LOG files located?
-You can find the log files path in _Config->Help & Info_, look for *SR Log Dir*.
+You can find the log files path in _Config->Help & Info_, look for *Medusa Log Dir*.
 
 *Note: Synology users can use WinSCP to gain access/browse to the root where the Medusa log is located: `/volume1/@appstore/medusa/var/Logs/application.log`*  
 
@@ -149,9 +149,10 @@ Its probbebly missing the `origin`. If so, shutdown Medusa and add it. Then rest
 `git pull -f master returned : fatal: 'master' does not appear to be a git repository`  
 
 ## ENABLE DEBUG FOR LOGS  
-1. Open SR interface  
+1. Open Medusa interface  
 2. Menu General Settings > Advanced Settings  
-3. Enable 'Enable debug'  
+3. Enable 'Enable debug' and save
+4. Restart Medusa
 
 Synology & QNAP users can use [WinSCP](https://winscp.net/eng/download.php) to access/browse SSH to extract the full Medusa log. For example: /volume1/@appstore/medusa/var/Logs/application.log
 
