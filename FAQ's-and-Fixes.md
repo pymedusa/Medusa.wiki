@@ -28,8 +28,8 @@ You can find the log files path in _Config->Help & Info_, look for *SR Log Dir*.
 *Note: Synology users can use WinSCP to gain access/browse to the root where the Medusa log is located: `/volume1/@appstore/medusa/var/Logs/application.log`*  
 
 ## How do i enable debug logs to get more detailed information in my logs?  
-Go to settings (gearwheels) ---> General ---> Advanced Settings. Enable the setting `Enable debug`. Or set in manually in your config.ini. The line is called `debug = 0` replace the 0 with 1 and save. (Make sure Medusa is not running!)
-If you like to upload the log you can use [pastebin] (http://pastebin.org) or an equivalent site.  
+Go to settings (gearwheels) ---> General ---> Advanced Settings. Enable the setting `Enable debug`, save and restart Medusa. Or set in manually in your config.ini. The line is called `debug = 0` replace the 0 with 1 and save. (Make sure Medusa is not running!)
+If you like to upload the log you can use [pastebin](http://pastebin.org) or an equivalent site.  
 
 ## Does Medusa support NAS devices?
 Yes. There are pre-built NAS versions of Medusa:
