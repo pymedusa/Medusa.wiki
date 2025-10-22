@@ -141,7 +141,7 @@ Lets you enable debug logs. This give you more log information than normal.is A 
 `Verify SSL Certs`  
 This feature enables the verification of SSL certificates for HTTPS etc.. This should only be disabled in case of SSL errors or for testing. But first check if you have installed pyton correctly with pyopenssl and cryptology.  
 `No Restart`  
-Only shutdown when restarting SR. Only select this when you have external software restarting SR automatically when it stops (like FireDaemon)  
+Only shutdown when restarting Medusa. Only select this when you have external software restarting Medusa automatically when it stops (like FireDaemon)  
 `Encrypt passwords`  
 Lets you encrypt passwords in your config.ini file. Make sure the password only contains ASCII characters.  
 `Unprotected calendar`  
