@@ -11,7 +11,7 @@ contribute to the wiki, please let us know.
 ### Installation
 
 - [Switch to Python 3](https://github.com/pymedusa/Medusa/wiki/Switch-to-Python-3)
-- [Windows](https://github.com/pymedusa/Medusa/wiki/Medusa-Windows-Installer) ([Installer](https://github.com/pymedusa/MedusaInstaller/releases))
+- [Windows setup](https://github.com/pymedusa/Medusa#installation) ([legacy installer information](https://github.com/pymedusa/Medusa/wiki/Medusa-Windows-Installer))
 - [Ubuntu/Debian](https://github.com/pymedusa/Medusa/wiki/Medusa-installation-Debian-Ubuntu)
 - [CentOS](https://github.com/pymedusa/Medusa/wiki/Medusa-installation-CentOS)
 - [Docker amd64 (official)](https://hub.docker.com/r/pymedusa/medusa) | [Docker amd64/arm/arm64](https://hub.docker.com/r/linuxserver/medusa)

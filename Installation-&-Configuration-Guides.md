@@ -1,7 +1,7 @@
 ### Official Installation Guides
 
 - [Switch to Python 3](https://github.com/pymedusa/Medusa/wiki/Switch-to-Python-3)
-- [Windows](https://github.com/pymedusa/Medusa/wiki/Medusa-Windows-Installer) ([Installer](https://github.com/pymedusa/MedusaInstaller/releases))
+- [Windows setup](https://github.com/pymedusa/Medusa#installation) ([legacy installer information](https://github.com/pymedusa/Medusa/wiki/Medusa-Windows-Installer))
 - [Ubuntu/Debian](https://github.com/pymedusa/Medusa/wiki/Medusa-installation-Debian-Ubuntu)
 - [CentOS](https://github.com/pymedusa/Medusa/wiki/Medusa-installation-CentOS)
 - [Docker amd64 (official)](https://hub.docker.com/r/pymedusa/medusa) | [Docker amd64/arm/arm64](https://hub.docker.com/r/linuxserver/medusa)
@@ -43,7 +43,7 @@ Medusa can be installed on many different systems. Below you will find guides fo
 For some of these guides you will need to provide a GitHub URL. If this is asked, please use the correct URL: https://github.com/pymedusa/Medusa.git
 
 ###### Windows:
-* https://github.com/pymedusa/MedusaInstaller/releases
+* [Current Windows setup and legacy installer information](https://github.com/pymedusa/Medusa/wiki/Medusa-Windows-Installer)
 
 ###### Debian/Ubuntu 14.04 with Upstart:
 * http://www.htpcguides.com/install-sickrage-ubuntu-14-04/

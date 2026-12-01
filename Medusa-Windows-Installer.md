@@ -1,33 +1,29 @@
-## Introduction ##
+## Current Windows installation
 
----
+For new installations, follow the [Windows source-installation instructions in Medusa's README](https://github.com/pymedusa/Medusa#installation). They cover the current Python requirements, Git, a virtual environment, and starting Medusa.
 
-For many novice users installing Medusa on a Windows machine can be confusing.
-Therefore we have created a Windows installer to simplify the process. This installer will download all the necessary files and automatically install them for you.
-It also will take care of creating a service, so that Medusa will automatically start with Windows.
-Both x32 and x64 bit installations are supported and automatically recognized.    
+### Legacy installer status
 
-## Network drive mappings ##
+The latest published Windows installer is [v0.6, released June 26, 2019](https://github.com/pymedusa/MedusaInstaller/releases/tag/0.6), as checked on December 1, 2026. It predates Medusa's current Python requirements and is not recommended for new installations. Reports of the old installer hanging while installing Python have not been resolved by a new installer release; see [Medusa issue #9808](https://github.com/pymedusa/Medusa/issues/9808).
+
+The historical walkthrough below describes that legacy installer. Use the current README instructions for a new setup. The source-installation quick start runs Medusa interactively and does not automatically create a Windows service.
+
+## Existing Windows service installations
 
 The installer uses a service (account) to run Medusa automatically on startup. This is a different account than your Windows user account which you use to login to Windows. Meaning that any network drive mappings are not existing for that (service) account and need to be created.
 Or edit the service to run with another [account](https://technet.microsoft.com/en-us/library/cc755249.aspx) that has the network drive mappings setup.
-You can manually change the account from the command prompt (administrative rights) with the below commands. :  
-```
-sc config "Medusa" obj= "username" password= "password"
-sc restart Medusa
-```  
+Check the account and its access to your media directories in Windows Services.
 
-If you are unable to get those setup correctly, you can always disable the service and start Medusa manually. Medusa will then run as the user that is logged in to Windows. Alternatively you can also install Medusa [manually](https://github.com/pymedusa/Medusa/wiki/SickRage-Windows-Installer/_edit#manual-installation-guides-for-windows)  
+If you are unable to get those setup correctly, you can always disable the service and start Medusa manually. Medusa will then run as the user that is logged in to Windows. Alternatively you can also install Medusa [manually](https://github.com/pymedusa/Medusa#installation).
 
 ---
 
-## Installing Medusa on Windows ##
+## Historical installer walkthrough
 
-Head over to the [Medusa Package Installer](https://github.com/pymedusa/MedusaInstaller/releases) and download the latest release.  
+The [2019 installer release](https://github.com/pymedusa/MedusaInstaller/releases/tag/0.6) is linked here for historical reference, not as the recommended installation method.
 (Special thanks to VinceVal for compiling this installer.)  
 
 Browse to the folder/location where you have placed the installer file and execute/run it.  
-(You might get a warning from `users account control` that the program is `Unknown`. Just ignore the warning, and click on `OK`.)  
 
 --
 ![1](https://cloud.githubusercontent.com/assets/7928052/9738295/15735238-564b-11e5-844e-74551c2e312a.png)  
@@ -103,19 +99,6 @@ Now you can access Medusa by opening your favorite browser and go to http://loca
 
 ---  
 
-## Manual installation guides for Windows ##
+## Manual installation on Windows
 
-In case you prefer to do the installation manually, than you can have a look at the below guides. Note that Cheetah isn't necessary anymore, so you don't have to install it.  
-
-`Official Windows installer:`  
-https://github.com/pymedusa/MedusaInstaller
-
-`Windows:`  
-http://www.htpcguides.com/install-sickrage-windows-usenet-torrent-tv/
-
-`System Service on All Windows Versions:`  
-http://www.htpcguides.com/create-sickrage-system-service-windows-versions/
-
-`Windows System Service v2:`  
-http://www.htpcguides.com/create-sickrage-windows-system-service-v2/
-
+Use the [current source-installation instructions](https://github.com/pymedusa/Medusa#installation), including the Windows PowerShell commands. Older SickRage installation guides describe dependencies and setup steps that may no longer apply to Medusa.
